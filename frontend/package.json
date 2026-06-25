@@ -1,0 +1,16 @@
+{
+  "name": "emergent-lint-testbed-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "oxlint -c .oxlintrc.json src"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "oxlint": "^0.15.0"
+  }
+}
